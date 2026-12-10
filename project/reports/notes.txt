@@ -1,0 +1,4 @@
+1. Jupyter Notebook is useful for data analysis.
+2. It executes code cell by cell.
+3. Python files are used for complete programs.
+4. Python files are easy to reuse.

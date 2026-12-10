@@ -1,0 +1,6 @@
+customer_id,name,city,order_id,amount
+101,Arun,Chennai,1,500.0
+101,Arun,Chennai,3,700.0
+101,Arun,Chennai,3,700.0
+102,Priya,Mumbai,2,
+103,Rahul,Chennai,4,300.0
